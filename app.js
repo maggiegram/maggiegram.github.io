@@ -176,7 +176,7 @@
       var ext = /^https?:/.test(l.href) ? ' target="_blank" rel="noopener"' : '';
       return '<li><a class="link" href="' + esc(l.href) + '"' + ext + '>' + esc(l.label) + '</a></li>';
     }).join('') +
-      '<li><a class="link" href="maggie-gram-cv.pdf" target="_blank" rel="noopener">CV</a></li>' +
+      '<li><a class="link" href="mgram-resume.pdf" target="_blank" rel="noopener">CV</a></li>' +
     '</ul>';
   }
 
@@ -187,7 +187,7 @@
       var ext = /^https?:/.test(l.href) ? ' target="_blank" rel="noopener"' : '';
       return '<li><a class="link" href="' + esc(l.href) + '"' + ext + '>' + esc(l.label) + '</a></li>';
     }).join('') +
-      '<li><a class="link" href="maggie-gram-cv.pdf" target="_blank" rel="noopener">CV</a></li>';
+      '<li><a class="link" href="mgram-resume.pdf" target="_blank" rel="noopener">CV</a></li>';
 
     return '' +
       '<footer class="footer">' +
@@ -684,7 +684,7 @@
             '<aside class="rail"><dl class="spec">' +
               roleLines(P.role, 'spec__roles') +
               (links ? '<div class="spec__row"><dt class="spec__k">Contact</dt><dd class="spec__v"><ul class="spec__list">' + links + '</ul></dd></div>' : '') +
-              '<div class="spec__row"><dt class="spec__k">CV</dt><dd class="spec__v"><a class="link" href="maggie-gram-cv.pdf" target="_blank" rel="noopener">Download CV (PDF)</a></dd></div>' +
+              '<div class="spec__row"><dt class="spec__k">CV</dt><dd class="spec__v"><a class="link" href="mgram-resume.pdf" target="_blank" rel="noopener">Download CV (PDF)</a></dd></div>' +
             '</dl></aside>' +
             '<div class="case__main">' +
               (P.bio ? '<div class="prose prose--bio reveal">' + nb(paras(P.bio)) + '</div>'
