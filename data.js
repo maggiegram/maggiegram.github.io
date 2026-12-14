@@ -8,7 +8,7 @@ window.PORTFOLIO = {
     "location": "Brooklyn, New York",
     "updated": "December 2026",
     "role": "Current: Senior staff designer, Core AI Systems, Google | Previous: Design lead and senior manager, Google Cloud Platform Security UX",
-    "statement": "Since 2020 I've worked on 0‑to‑1 security, safety, and AI‑systems products at Google, first as a product designer and then as design lead. My work keeps returning to trust and delegation: when an agent acts or makes a judgment on someone's behalf, how does it communicate risk and stay answerable? I build to think, testing ideas against live models, in working code, until the real failure modes show up.",
+    "statement": "I design systems where getting it wrong has real consequences — from runtime guardrails and cloud-security tools to agentic workflows for high-stakes knowledge work. In 2026, I taught a 200-person design-and-research org to prototype full-stack in working code, against real data, so as to test and learn faster. I think the scarcest resource left in software is human judgment.",
     "bio": "I joined Google in 2020 as a product designer in Cloud Security UX, working on account security, compliance, and risk quantification, and then grew and led the Platform Security design team behind Security Command Center, AI Protection, and Model Armor. Early this year I left Cloud to return to hands‑on work as a Senior Staff IC on a small team of design technologists, working on Google's highest‑priority internal AI‑systems projects. This year that has meant designing agentic workflows for knowledge workers, building systems that learn from expert corrections, and setting up evaluation harnesses, all in working code.\n\nI want to work next on how people live and work alongside increasingly capable AI. The hard design problems right now include not just what a model can do, but how it earns calibrated trust in real workflows: how it sets expectations up front, explains its reasoning, handles uncertainty and refusal, adapts to human judgment, and stays legible when it acts on someone’s behalf. That’s where I want to get my hands dirty.\n\nBefore Google I designed for digital product agencies, with clients including Merck, Nestlé Health Science, Marriott, AARP, and Blue Cross Blue Shield's Federal Employee Program. I hold a Ph.D. in English and cultural history from Harvard, where I also completed constitutional‑law coursework at the law school, and I taught experience design at the Maryland Institute College of Art. My book *The Invention of Design* was published by Basic Books in June 2025; *The Atlantic* called it \"fascinating, rigorously researched,\" and *The New Yorker* named it one of the best books of 2025.\n\nMy partner Jen and I live in Bedford‑Stuyvesant, Brooklyn, with our two little girls and an elderly Italian Greyhound. I love coffee, running in Prospect Park, riding my kids around on a goofy cargo e‑bike, having friends over for dinner, and reading too late into the night.",
     "colophon": "Set in Newsreader, IBM Plex Sans, and IBM Plex Mono. Pale eucalyptus paper, deep forest ink, light and dark themes. Static files with no framework and no build step, so it outlives its dependencies.",
     "evidenceNote": "These case studies are Google work. I describe them using only public product names, public launch facts, and patterns I'm free to discuss, and I try to call out where a number or a screen has to stay behind the wall. If you want more detail on any of them — the research, the metrics, the screens — ask me; I can walk through more in conversation than I can publish.",
@@ -98,7 +98,7 @@ window.PORTFOLIO = {
       "sub": "Basic Books (Hachette), 2025.",
       "note": "A history of how the idea of “design” came to mean what we now think it means (functionality, beauty, problem-solving, human-centricity, a way of thinking …) over the course of the twentieth century. Reviewed in *The Atlantic*; named one of *The New Yorker*’s best books of 2025.",
       "year": "2025",
-      "kind": "Book",
+      "kind": "External",
       "visibility": "external",
       "externalReviewed": "2026-12-14"
     },
@@ -107,7 +107,7 @@ window.PORTFOLIO = {
       "sub": "Interactive essay, 2026.",
       "note": "What happens when one-size-fits-all apps give way to individualized closed loops: five design hunches on when an agent should ask, how it checks against the real world, how it earns trust, how it fails out loud, and why we should count jobs done instead of attention paid.",
       "year": "2026",
-      "kind": "Interactive essay",
+      "kind": "Internal",
       "visibility": "external",
       "externalReviewed": "2026-12-14"
     },
@@ -116,7 +116,7 @@ window.PORTFOLIO = {
       "sub": "Essay and talk, 2026.",
       "note": "A framework evaluating AI design tooling by practitioner growth, solution breadth, and user agency — distinguishing loops that optimize a system from loops that build human capability.",
       "year": "2026",
-      "kind": "Essay and talk",
+      "kind": "Internal",
       "visibility": "external",
       "externalReviewed": "2026-12-14"
     },
@@ -125,7 +125,7 @@ window.PORTFOLIO = {
       "sub": "Summit talk, 2026.",
       "note": "A talk for Google Core UX on using agentic coding tools to reimagine the systems beneath product surfaces — prompting with goals rather than tasks and prototyping function and system behavior from the inside out, rather than treating ADEs as faster wireframing tools.",
       "year": "2026",
-      "kind": "Summit talk",
+      "kind": "Internal",
       "visibility": "external",
       "externalReviewed": "2026-12-14"
     }
