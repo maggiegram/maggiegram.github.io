@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680">
+  
+  <defs>
+    <style>
+      .bg { fill: #e9efec; }
+      .card { fill: #f4f7f5; }
+      .card-muted { fill: #e0e8e4; }
+      .card-dark { fill: #1e5242; }
+      .card-mint { fill: #d2e5da; }
+      .card-amber { fill: #e8e2ce; }
+      .pill-dark { fill: #12201c; }
+      .pill-muted { fill: #e0e8e4; }
+      .pill-mint { fill: #d2e5da; }
+      .pill-amber { fill: #e8e2ce; }
+      .rule { stroke: #cbd7d1; stroke-width: 1; }
+      .dash { stroke: #cbd7d1; stroke-width: 1; stroke-dasharray: 4 4; }
+      .arrow { stroke: #354740; stroke-width: 1.5; fill: none; }
+      .arrow-accent { stroke: #1e5242; stroke-width: 1.75; fill: none; }
+      .arrow-amber { stroke: #5c430b; stroke-width: 1.5; fill: none; }
+      .eyebrow { font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 1.2px; fill: #56665f; font-weight: 500; }
+      .eyebrow-light { font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 1.1px; fill: #b7d7c8; font-weight: 500; }
+      .eyebrow-amber { font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 1.1px; fill: #5c430b; font-weight: 500; }
+      .eyebrow-mint { font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 1.1px; fill: #13442a; font-weight: 500; }
+      .title { font-family: 'IBM Plex Sans', system-ui, sans-serif; font-size: 22px; font-weight: 500; fill: #12201c; letter-spacing: -0.4px; }
+      .h3 { font-family: 'IBM Plex Sans', system-ui, sans-serif; font-size: 16px; font-weight: 600; fill: #12201c; }
+      .h3-light { font-family: 'IBM Plex Sans', system-ui, sans-serif; font-size: 16px; font-weight: 600; fill: #f4f7f5; }
+      .h4 { font-family: 'IBM Plex Sans', system-ui, sans-serif; font-size: 13.5px; font-weight: 600; fill: #12201c; }
+      .h4-mint { font-family: 'IBM Plex Sans', system-ui, sans-serif; font-size: 13.5px; font-weight: 600; fill: #13442a; }
+      .h4-amber { font-family: 'IBM Plex Sans', system-ui, sans-serif; font-size: 13.5px; font-weight: 600; fill: #5c430b; }
+      .body { font-family: 'IBM Plex Sans', system-ui, sans-serif; font-size: 12.5px; fill: #354740; }
+      .body-light { font-family: 'IBM Plex Sans', system-ui, sans-serif; font-size: 12.5px; fill: #d8e8e0; }
+      .body-sm { font-family: 'IBM Plex Sans', system-ui, sans-serif; font-size: 11.5px; fill: #354740; }
+      .body-amber { font-family: 'IBM Plex Sans', system-ui, sans-serif; font-size: 11.5px; fill: #5c430b; }
+      .body-mint { font-family: 'IBM Plex Sans', system-ui, sans-serif; font-size: 11.5px; fill: #13442a; }
+      .mono-sm { font-family: 'IBM Plex Mono', monospace; font-size: 10.5px; fill: #354740; }
+      .mono-light { font-family: 'IBM Plex Mono', monospace; font-size: 10.5px; fill: #e5ede9; }
+      .mono-mint { font-family: 'IBM Plex Mono', monospace; font-size: 10px; fill: #13442a; font-weight: 500; }
+      .mono-amber { font-family: 'IBM Plex Mono', monospace; font-size: 10px; fill: #5c430b; font-weight: 500; }
+    </style>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 2 L 8 5 L 1 8" fill="none" stroke="#354740" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="ah-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 2 L 8 5 L 1 8" fill="none" stroke="#1e5242" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="ah-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 2 L 8 5 L 1 8" fill="none" stroke="#5c430b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="680" rx="16" class="bg"/>
+  <text x="52" y="54" class="eyebrow">UNIFIED COMPLIANCE</text>
+  <text x="52" y="84" class="title">Rethinking cloud compliance from first principles</text>
+  <line x1="52" y1="106" x2="1148" y2="106" class="rule"/>
+
+  <!-- LEFT: 4 FRAGMENTED PRODUCTS -->
+  <text x="52" y="138" class="eyebrow">BEFORE · FOUR DISCONNECTED PRODUCTS</text>
+
+  <rect x="52" y="156" width="276" height="72" rx="12" class="card"/>
+  <text x="72" y="185" class="h4">Assured Workloads</text>
+  <text x="72" y="206" class="body-sm">Regulated-cloud boundaries</text>
+
+  <rect x="52" y="242" width="276" height="72" rx="12" class="card"/>
+  <text x="72" y="271" class="h4">Audit Manager</text>
+  <text x="72" y="292" class="body-sm">Point-in-time audit evidence</text>
+
+  <rect x="52" y="328" width="276" height="72" rx="12" class="card"/>
+  <text x="72" y="357" class="h4">Security Command Center</text>
+  <text x="72" y="378" class="body-sm">Security findings &amp; benchmarks</text>
+
+  <rect x="52" y="414" width="276" height="72" rx="12" class="card"/>
+  <text x="72" y="443" class="h4">Security Posture</text>
+  <text x="72" y="464" class="body-sm">Config drift &amp; org policies</text>
+
+  <text x="52" y="514" class="body-sm">Four roadmaps, four mental models of a “control.”</text>
+
+  <!-- CONVERGING ARROWS -->
+  <path d="M 334 192 C 378 192, 372 321, 412 321" class="arrow-accent" marker-end="url(#ah-accent)"/>
+  <path d="M 334 278 C 374 278, 372 321, 412 321" class="arrow-accent"/>
+  <path d="M 334 364 C 374 364, 372 321, 412 321" class="arrow-accent"/>
+  <path d="M 334 450 C 378 450, 372 321, 412 321" class="arrow-accent"/>
+
+  <!-- CENTER: ONE SHARED OBJECT -->
+  <text x="418" y="138" class="eyebrow-mint">THE INDUSTRY-FIRST OBJECT</text>
+  <rect x="418" y="156" width="318" height="330" rx="16" class="card-dark"/>
+  <text x="442" y="188" class="eyebrow-light">ONE COMPOSABLE UNIT</text>
+  <text x="442" y="220" class="title" style="fill:#f4f7f5;font-size:24px;">Cloud Control</text>
+  <text x="442" y="246" class="body-light">Bundles all three logics into one</text>
+  <text x="442" y="264" class="body-light">reusable, customizable object:</text>
+
+  <rect x="442" y="286" width="270" height="44" rx="10" class="pill-dark"/>
+  <text x="460" y="313" class="mono-light">01  DETECTIVE  · continuous monitoring</text>
+
+  <rect x="442" y="340" width="270" height="44" rx="10" class="pill-dark"/>
+  <text x="460" y="367" class="mono-light">02  PREVENTIVE · guardrails at deploy</text>
+
+  <rect x="442" y="394" width="270" height="44" rx="10" class="pill-dark"/>
+  <text x="460" y="421" class="mono-light">03  AUDIT      · automated proof</text>
+
+  <text x="442" y="466" class="eyebrow-light">NEITHER TEAM OWNED IT · ALL COULD USE IT</text>
+
+  <!-- ARROW TO RIGHT -->
+  <line x1="742" y1="321" x2="790" y2="321" class="arrow-accent" marker-end="url(#ah-accent)"/>
+
+  <!-- RIGHT: FRAMEWORKS + JTBD + NEXT LAUNCH -->
+  <text x="798" y="138" class="eyebrow">AFTER · ONE UNIFIED CONTROL PLANE</text>
+
+  <rect x="798" y="156" width="350" height="198" rx="14" class="card"/>
+  <text x="820" y="184" class="eyebrow-mint">COMPLIANCE MANAGER</text>
+  <text x="820" y="210" class="h3">Frameworks &amp; controls-first UX</text>
+  <text x="820" y="236" class="body-sm">Recombine Cloud Controls into standard,</text>
+  <text x="820" y="254" class="body-sm">regulated, or custom Frameworks (CIS, NIST,</text>
+  <text x="820" y="272" class="body-sm">FedRAMP) — one-click or Terraform.</text>
+
+  <rect x="820" y="294" width="96" height="36" rx="8" class="card-mint"/>
+  <text x="868" y="317" text-anchor="middle" class="h4-mint">Configure</text>
+  <rect x="925" y="294" width="96" height="36" rx="8" class="card-mint"/>
+  <text x="973" y="317" text-anchor="middle" class="h4-mint">Monitor</text>
+  <rect x="1030" y="294" width="96" height="36" rx="8" class="card-mint"/>
+  <text x="1078" y="317" text-anchor="middle" class="h4-mint">Prove</text>
+
+  <rect x="798" y="372" width="350" height="114" rx="14" class="card-amber"/>
+  <text x="820" y="400" class="eyebrow-amber">SET UP CLOUD’S NEXT 0-TO-1 LAUNCH</text>
+  <text x="820" y="425" class="h4-amber">AI Protection (2025)</text>
+  <text x="820" y="447" class="body-amber">Extensible control plane ready for AI</text>
+  <text x="820" y="465" class="body-amber">&amp; agent security controls out of the box</text>
+
+  <!-- BOTTOM OUTCOME BAR -->
+  <rect x="52" y="564" width="1096" height="68" rx="14" class="card-mint"/>
+  <text x="78" y="591" class="eyebrow-mint">TRUST METRIC</text>
+  <text x="78" y="616" class="h4-mint">Measured real customer trust by how often teams upgraded a control from detective monitoring to preventive enforcement</text>
+</svg>

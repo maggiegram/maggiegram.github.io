@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680">
+  
+  <defs>
+    <style>
+      .bg { fill: #e9efec; }
+      .card { fill: #f4f7f5; }
+      .card-muted { fill: #e0e8e4; }
+      .card-dark { fill: #1e5242; }
+      .card-mint { fill: #d2e5da; }
+      .card-amber { fill: #e8e2ce; }
+      .pill-dark { fill: #12201c; }
+      .pill-muted { fill: #e0e8e4; }
+      .pill-mint { fill: #d2e5da; }
+      .pill-amber { fill: #e8e2ce; }
+      .rule { stroke: #cbd7d1; stroke-width: 1; }
+      .dash { stroke: #cbd7d1; stroke-width: 1; stroke-dasharray: 4 4; }
+      .arrow { stroke: #354740; stroke-width: 1.5; fill: none; }
+      .arrow-accent { stroke: #1e5242; stroke-width: 1.75; fill: none; }
+      .arrow-amber { stroke: #5c430b; stroke-width: 1.5; fill: none; }
+      .eyebrow { font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 1.2px; fill: #56665f; font-weight: 500; }
+      .eyebrow-light { font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 1.1px; fill: #b7d7c8; font-weight: 500; }
+      .eyebrow-amber { font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 1.1px; fill: #5c430b; font-weight: 500; }
+      .eyebrow-mint { font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 1.1px; fill: #13442a; font-weight: 500; }
+      .title { font-family: 'IBM Plex Sans', system-ui, sans-serif; font-size: 22px; font-weight: 500; fill: #12201c; letter-spacing: -0.4px; }
+      .h3 { font-family: 'IBM Plex Sans', system-ui, sans-serif; font-size: 16px; font-weight: 600; fill: #12201c; }
+      .h3-light { font-family: 'IBM Plex Sans', system-ui, sans-serif; font-size: 16px; font-weight: 600; fill: #f4f7f5; }
+      .h4 { font-family: 'IBM Plex Sans', system-ui, sans-serif; font-size: 13.5px; font-weight: 600; fill: #12201c; }
+      .h4-mint { font-family: 'IBM Plex Sans', system-ui, sans-serif; font-size: 13.5px; font-weight: 600; fill: #13442a; }
+      .h4-amber { font-family: 'IBM Plex Sans', system-ui, sans-serif; font-size: 13.5px; font-weight: 600; fill: #5c430b; }
+      .body { font-family: 'IBM Plex Sans', system-ui, sans-serif; font-size: 12.5px; fill: #354740; }
+      .body-light { font-family: 'IBM Plex Sans', system-ui, sans-serif; font-size: 12.5px; fill: #d8e8e0; }
+      .body-sm { font-family: 'IBM Plex Sans', system-ui, sans-serif; font-size: 11.5px; fill: #354740; }
+      .body-amber { font-family: 'IBM Plex Sans', system-ui, sans-serif; font-size: 11.5px; fill: #5c430b; }
+      .body-mint { font-family: 'IBM Plex Sans', system-ui, sans-serif; font-size: 11.5px; fill: #13442a; }
+      .mono-sm { font-family: 'IBM Plex Mono', monospace; font-size: 10.5px; fill: #354740; }
+      .mono-light { font-family: 'IBM Plex Mono', monospace; font-size: 10.5px; fill: #e5ede9; }
+      .mono-mint { font-family: 'IBM Plex Mono', monospace; font-size: 10px; fill: #13442a; font-weight: 500; }
+      .mono-amber { font-family: 'IBM Plex Mono', monospace; font-size: 10px; fill: #5c430b; font-weight: 500; }
+    </style>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 2 L 8 5 L 1 8" fill="none" stroke="#354740" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="ah-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 2 L 8 5 L 1 8" fill="none" stroke="#1e5242" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="ah-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 2 L 8 5 L 1 8" fill="none" stroke="#5c430b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="680" rx="16" class="bg"/>
+  <text x="52" y="54" class="eyebrow">MODEL ARMOR</text>
+  <text x="52" y="84" class="title">Two sides of a runtime guardrail</text>
+  <line x1="52" y1="106" x2="1148" y2="106" class="rule"/>
+
+  <!-- SIDE A -->
+  <text x="52" y="138" class="eyebrow">SIDE A · CONFIGURING THE GUARDRAIL</text>
+
+  <rect x="52" y="156" width="248" height="148" rx="14" class="card"/>
+  <text x="72" y="182" class="eyebrow">01 TEMPLATE</text>
+  <text x="72" y="206" class="h3">Classifiers &amp; levels</text>
+  <text x="72" y="229" class="body-sm">Prompt injection · Sensitive data</text>
+  <text x="72" y="246" class="body-sm">Harmful content · Malicious URLs</text>
+  <rect x="72" y="264" width="208" height="24" rx="12" class="pill-muted"/>
+  <text x="176" y="280" text-anchor="middle" class="mono-sm">High · Med+ · Low+ thresholds</text>
+
+  <line x1="304" y1="230" x2="344" y2="230" class="arrow" marker-end="url(#ah)"/>
+
+  <rect x="348" y="156" width="286" height="148" rx="14" class="card-dark"/>
+  <text x="368" y="182" class="eyebrow-light">02 RUNTIME SCREEN</text>
+  <text x="368" y="206" class="h3-light">Model Armor</text>
+  <text x="368" y="229" class="body-light">Fast fixed-category classifiers</text>
+  <text x="368" y="246" class="body-light">Single-turn verdict · no chat memory</text>
+  <rect x="368" y="264" width="246" height="24" rx="12" class="pill-dark"/>
+  <text x="491" y="280" text-anchor="middle" class="mono-light">Inspect only · Block · Redact</text>
+
+  <line x1="638" y1="230" x2="678" y2="230" class="arrow" marker-end="url(#ah)"/>
+
+  <rect x="682" y="156" width="466" height="148" rx="14" class="card"/>
+  <text x="702" y="182" class="eyebrow">03 FEEDBACK &amp; VISIBILITY</text>
+  <rect x="702" y="196" width="204" height="92" rx="10" class="card-mint"/>
+  <text x="716" y="218" class="h4-mint">Monitoring</text>
+  <text x="716" y="237" class="body-mint">Real-time threats &amp;</text>
+  <text x="716" y="253" class="body-mint">blocked volume</text>
+  <text x="716" y="276" class="mono-mint">SHIPPED · GA DEC 2025</text>
+
+  <rect x="920" y="196" width="210" height="92" rx="10" class="card-amber"/>
+  <text x="934" y="218" class="h4-amber">Explainability &amp; policy</text>
+  <text x="934" y="237" class="body-amber">Why a block fired safely,</text>
+  <text x="934" y="253" class="body-amber">&amp; plain-language intent</text>
+  <text x="934" y="276" class="mono-amber">ADVOCATED &amp; EXPLORED</text>
+
+  <line x1="52" y1="336" x2="1148" y2="336" class="dash"/>
+
+  <!-- SIDE B -->
+  <text x="52" y="368" class="eyebrow">SIDE B · BEING REFUSED BY THE GUARDRAIL</text>
+
+  <rect x="52" y="386" width="456" height="246" rx="14" class="card-muted"/>
+  <text x="74" y="414" class="eyebrow-amber">BEFORE · OPAQUE REFUSAL</text>
+  <text x="74" y="442" class="h3">“Request blocked by policy.”</text>
+  <text x="74" y="466" class="body-sm">No classifier named. No reason given. No path to contest.</text>
+  <rect x="74" y="490" width="412" height="126" rx="10" class="card-amber"/>
+  <text x="92" y="514" class="h4-amber">What happens in practice:</text>
+  <text x="92" y="536" class="body-amber">Legitimate prompts fail silently without explanation.</text>
+  <text x="92" y="555" class="body-amber">The system feels arbitrary, erodes trust, and teams lose</text>
+  <text x="92" y="574" class="body-amber">the first real signal of how often their guardrail is wrong.</text>
+  <text x="92" y="596" class="body-amber" font-weight="600">Work is blocked.</text>
+
+  <line x1="516" y1="509" x2="564" y2="509" class="arrow-accent" marker-end="url(#ah-accent)"/>
+
+  <rect x="572" y="386" width="576" height="246" rx="14" class="card"/>
+  <text x="594" y="414" class="eyebrow-mint">AFTER · REFUSAL WITH A DOOR</text>
+  <text x="594" y="442" class="h3">Set expectations, separate risk, offer recourse</text>
+
+  <rect x="594" y="464" width="168" height="114" rx="10" class="card-muted"/>
+  <text x="610" y="488" class="h4">Hard block</text>
+  <text x="610" y="510" class="body-sm">High-risk match</text>
+  <text x="610" y="527" class="body-sm">with clear reason</text>
+  <text x="610" y="544" class="body-sm">and upfront context</text>
+
+  <rect x="776" y="464" width="168" height="114" rx="10" class="card-amber"/>
+  <text x="792" y="488" class="h4-amber">Warning flag</text>
+  <text x="792" y="510" class="body-amber">Lower-risk match</text>
+  <text x="792" y="527" class="body-amber">held behind a gate</text>
+  <text x="792" y="544" class="body-amber">instead of hard stop</text>
+
+  <rect x="958" y="464" width="168" height="114" rx="10" class="card-mint"/>
+  <text x="974" y="488" class="h4-mint">Dispute path</text>
+  <text x="974" y="510" class="body-mint">Timely human review</text>
+  <text x="974" y="527" class="body-mint">&amp; false-positive</text>
+  <text x="974" y="544" class="body-mint">calibration signal</text>
+
+  <!-- Either Hard block or Warning flag can lead to Dispute path -->
+  <path d="M 678 578 L 678 606 L 1042 606 L 1042 582" class="arrow-accent" marker-end="url(#ah-accent)"/>
+  <line x1="860" y1="578" x2="860" y2="606" class="arrow-accent"/>
+  <rect x="724" y="595" width="236" height="20" rx="10" class="card"/>
+  <text x="842" y="609" text-anchor="middle" class="eyebrow-mint">EITHER CAN LEAD TO DISPUTE</text>
+</svg>

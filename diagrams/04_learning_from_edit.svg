@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680">
+  
+  <defs>
+    <style>
+      .bg { fill: #e9efec; }
+      .card { fill: #f4f7f5; }
+      .card-muted { fill: #e0e8e4; }
+      .card-dark { fill: #1e5242; }
+      .card-mint { fill: #d2e5da; }
+      .card-amber { fill: #e8e2ce; }
+      .pill-dark { fill: #12201c; }
+      .pill-muted { fill: #e0e8e4; }
+      .pill-mint { fill: #d2e5da; }
+      .pill-amber { fill: #e8e2ce; }
+      .rule { stroke: #cbd7d1; stroke-width: 1; }
+      .dash { stroke: #cbd7d1; stroke-width: 1; stroke-dasharray: 4 4; }
+      .arrow { stroke: #354740; stroke-width: 1.5; fill: none; }
+      .arrow-accent { stroke: #1e5242; stroke-width: 1.75; fill: none; }
+      .arrow-amber { stroke: #5c430b; stroke-width: 1.5; fill: none; }
+      .eyebrow { font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 1.2px; fill: #56665f; font-weight: 500; }
+      .eyebrow-light { font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 1.1px; fill: #b7d7c8; font-weight: 500; }
+      .eyebrow-amber { font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 1.1px; fill: #5c430b; font-weight: 500; }
+      .eyebrow-mint { font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 1.1px; fill: #13442a; font-weight: 500; }
+      .title { font-family: 'IBM Plex Sans', system-ui, sans-serif; font-size: 22px; font-weight: 500; fill: #12201c; letter-spacing: -0.4px; }
+      .h3 { font-family: 'IBM Plex Sans', system-ui, sans-serif; font-size: 16px; font-weight: 600; fill: #12201c; }
+      .h3-light { font-family: 'IBM Plex Sans', system-ui, sans-serif; font-size: 16px; font-weight: 600; fill: #f4f7f5; }
+      .h4 { font-family: 'IBM Plex Sans', system-ui, sans-serif; font-size: 13.5px; font-weight: 600; fill: #12201c; }
+      .h4-mint { font-family: 'IBM Plex Sans', system-ui, sans-serif; font-size: 13.5px; font-weight: 600; fill: #13442a; }
+      .h4-amber { font-family: 'IBM Plex Sans', system-ui, sans-serif; font-size: 13.5px; font-weight: 600; fill: #5c430b; }
+      .body { font-family: 'IBM Plex Sans', system-ui, sans-serif; font-size: 12.5px; fill: #354740; }
+      .body-light { font-family: 'IBM Plex Sans', system-ui, sans-serif; font-size: 12.5px; fill: #d8e8e0; }
+      .body-sm { font-family: 'IBM Plex Sans', system-ui, sans-serif; font-size: 11.5px; fill: #354740; }
+      .body-amber { font-family: 'IBM Plex Sans', system-ui, sans-serif; font-size: 11.5px; fill: #5c430b; }
+      .body-mint { font-family: 'IBM Plex Sans', system-ui, sans-serif; font-size: 11.5px; fill: #13442a; }
+      .mono-sm { font-family: 'IBM Plex Mono', monospace; font-size: 10.5px; fill: #354740; }
+      .mono-light { font-family: 'IBM Plex Mono', monospace; font-size: 10.5px; fill: #e5ede9; }
+      .mono-mint { font-family: 'IBM Plex Mono', monospace; font-size: 10px; fill: #13442a; font-weight: 500; }
+      .mono-amber { font-family: 'IBM Plex Mono', monospace; font-size: 10px; fill: #5c430b; font-weight: 500; }
+    </style>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 2 L 8 5 L 1 8" fill="none" stroke="#354740" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="ah-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 2 L 8 5 L 1 8" fill="none" stroke="#1e5242" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="ah-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 2 L 8 5 L 1 8" fill="none" stroke="#5c430b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="680" rx="16" class="bg"/>
+  <text x="52" y="54" class="eyebrow">SELF-IMPROVING REPORTING LOOP</text>
+  <text x="52" y="84" class="title">Learning from the edit without suppressing dissent</text>
+  <line x1="52" y1="106" x2="1148" y2="106" class="rule"/>
+
+  <!-- TWO TRACKS BAR -->
+  <rect x="52" y="124" width="532" height="58" rx="12" class="card"/>
+  <text x="72" y="147" class="eyebrow">TRACK 1 · TACTICAL UX IN CODE</text>
+  <text x="72" y="168" class="body-sm">Heuristic audit · Context health · Cut redundant wrappers · Inline studio</text>
+
+  <rect x="604" y="124" width="544" height="58" rx="12" class="card-mint"/>
+  <text x="624" y="147" class="eyebrow-mint">TRACK 2 · STRATEGIC LEARNING LOOP &amp; RULE-APPROVAL UI</text>
+  <text x="624" y="168" class="body-mint">Earn consent to capture expertise · Guard against suppressing difficulty &amp; dissent</text>
+
+  <!-- MAIN LOOP -->
+  <text x="52" y="216" class="eyebrow">THE LEARNING LOOP · CAPTURE BY CONTRAST, GATED BY CONSENT &amp; A SKEPTIC</text>
+
+  <rect x="52" y="234" width="234" height="206" rx="14" class="card"/>
+  <text x="72" y="262" class="eyebrow">01 SIGNAL</text>
+  <text x="72" y="288" class="h3" style="font-size:14.5px;">Report and manager’s edit</text>
+  <text x="72" y="314" class="body-sm">Weekly corrections of a synthesis</text>
+  <text x="72" y="331" class="body-sm">across email, calendar, docs, chat,</text>
+  <text x="72" y="348" class="body-sm">bug-tracking, and tasks.</text>
+  <rect x="72" y="396" width="194" height="24" rx="12" class="pill-muted"/>
+  <text x="169" y="412" text-anchor="middle" class="mono-sm">Volunteered in context</text>
+
+  <line x1="290" y1="337" x2="322" y2="337" class="arrow" marker-end="url(#ah)"/>
+
+  <rect x="326" y="234" width="252" height="206" rx="14" class="card"/>
+  <text x="346" y="262" class="eyebrow">02 DECOMPOSE &amp; ROUTE</text>
+  <text x="346" y="288" class="h3">Two-axis check</text>
+  <text x="346" y="314" class="h4">What changed:</text>
+  <text x="346" y="332" class="body-sm">Fact · Scope · Framing · Style</text>
+  <text x="346" y="360" class="h4">Why it changed:</text>
+  <text x="346" y="378" class="body-sm">Model wrong → extraction</text>
+  <text x="346" y="395" class="body-sm">Local context → scoped rule</text>
+  <text x="346" y="412" class="body-sm">Taste → presentation only</text>
+
+  <line x1="582" y1="337" x2="614" y2="337" class="arrow-amber" marker-end="url(#ah-amber)"/>
+
+  <rect x="618" y="234" width="252" height="206" rx="14" class="card-amber"/>
+  <text x="638" y="262" class="eyebrow-amber">03 INDEPENDENT GATE</text>
+  <text x="638" y="288" class="h3" style="fill:#5c430b;">Adversarial skeptic</text>
+  <text x="638" y="316" class="body-amber">Separate stance: doubt by default.</text>
+  <text x="638" y="344" class="body-amber">Checks modality &amp; attribution</text>
+  <text x="638" y="361" class="body-amber">against primary sources so</text>
+  <text x="638" y="378" class="body-amber">difficulty and dissent cannot</text>
+  <text x="638" y="395" class="body-amber">be quietly edited out.</text>
+
+  <line x1="874" y1="337" x2="906" y2="337" class="arrow-accent" marker-end="url(#ah-accent)"/>
+
+  <rect x="910" y="234" width="238" height="206" rx="14" class="card-dark"/>
+  <text x="930" y="262" class="eyebrow-light">04 CONSENT &amp; MEMORY</text>
+  <text x="930" y="288" class="h3-light">Rule-approval UI</text>
+  <text x="930" y="314" class="body-light">Never learn silently.</text>
+  <text x="930" y="332" class="body-light">Earn consent by showing</text>
+  <text x="930" y="350" class="body-light">the rule before it persists.</text>
+  <rect x="930" y="394" width="198" height="26" rx="13" class="pill-dark"/>
+  <text x="1029" y="411" text-anchor="middle" class="mono-light">Accept · Narrow · Reject</text>
+
+  <!-- RETURN LOOP -->
+  <path d="M 1029 440 L 1029 492 L 169 492 L 169 446" class="arrow-accent" marker-end="url(#ah-accent)"/>
+  <rect x="380" y="479" width="440" height="24" rx="12" class="bg"/>
+  <text x="600" y="495" text-anchor="middle" class="eyebrow">RULE HISTORY · REVERSAL · EXCEPTION · DRIFT CHECK</text>
+
+  <!-- BOTTOM METRIC BAR -->
+  <rect x="52" y="534" width="1096" height="98" rx="14" class="card"/>
+  <text x="76" y="562" class="eyebrow">HEALTH METRIC · EDIT COMPOSITION (NOT EDIT VOLUME)</text>
+  <rect x="76" y="576" width="522" height="40" rx="10" class="card-mint"/>
+  <text x="92" y="601" class="body-mint"><tspan font-weight="600">Real learning:</tspan> factual fixes fall while style and relevance edits persist</text>
+  <rect x="612" y="576" width="512" height="40" rx="10" class="card-amber"/>
+  <text x="628" y="601" class="body-amber"><tspan font-weight="600">Disengagement:</tspan> all edits drop together (manager stopped looking)</text>
+</svg>

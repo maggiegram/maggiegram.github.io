@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680">
+  
+  <defs>
+    <style>
+      .bg { fill: #e9efec; }
+      .card { fill: #f4f7f5; }
+      .card-muted { fill: #e0e8e4; }
+      .card-dark { fill: #1e5242; }
+      .card-mint { fill: #d2e5da; }
+      .card-amber { fill: #e8e2ce; }
+      .pill-dark { fill: #12201c; }
+      .pill-muted { fill: #e0e8e4; }
+      .pill-mint { fill: #d2e5da; }
+      .pill-amber { fill: #e8e2ce; }
+      .rule { stroke: #cbd7d1; stroke-width: 1; }
+      .dash { stroke: #cbd7d1; stroke-width: 1; stroke-dasharray: 4 4; }
+      .arrow { stroke: #354740; stroke-width: 1.5; fill: none; }
+      .arrow-accent { stroke: #1e5242; stroke-width: 1.75; fill: none; }
+      .arrow-amber { stroke: #5c430b; stroke-width: 1.5; fill: none; }
+      .eyebrow { font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 1.2px; fill: #56665f; font-weight: 500; }
+      .eyebrow-light { font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 1.1px; fill: #b7d7c8; font-weight: 500; }
+      .eyebrow-amber { font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 1.1px; fill: #5c430b; font-weight: 500; }
+      .eyebrow-mint { font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 1.1px; fill: #13442a; font-weight: 500; }
+      .title { font-family: 'IBM Plex Sans', system-ui, sans-serif; font-size: 22px; font-weight: 500; fill: #12201c; letter-spacing: -0.4px; }
+      .h3 { font-family: 'IBM Plex Sans', system-ui, sans-serif; font-size: 16px; font-weight: 600; fill: #12201c; }
+      .h3-light { font-family: 'IBM Plex Sans', system-ui, sans-serif; font-size: 16px; font-weight: 600; fill: #f4f7f5; }
+      .h4 { font-family: 'IBM Plex Sans', system-ui, sans-serif; font-size: 13.5px; font-weight: 600; fill: #12201c; }
+      .h4-mint { font-family: 'IBM Plex Sans', system-ui, sans-serif; font-size: 13.5px; font-weight: 600; fill: #13442a; }
+      .h4-amber { font-family: 'IBM Plex Sans', system-ui, sans-serif; font-size: 13.5px; font-weight: 600; fill: #5c430b; }
+      .body { font-family: 'IBM Plex Sans', system-ui, sans-serif; font-size: 12.5px; fill: #354740; }
+      .body-light { font-family: 'IBM Plex Sans', system-ui, sans-serif; font-size: 12.5px; fill: #d8e8e0; }
+      .body-sm { font-family: 'IBM Plex Sans', system-ui, sans-serif; font-size: 11.5px; fill: #354740; }
+      .body-amber { font-family: 'IBM Plex Sans', system-ui, sans-serif; font-size: 11.5px; fill: #5c430b; }
+      .body-mint { font-family: 'IBM Plex Sans', system-ui, sans-serif; font-size: 11.5px; fill: #13442a; }
+      .mono-sm { font-family: 'IBM Plex Mono', monospace; font-size: 10.5px; fill: #354740; }
+      .mono-light { font-family: 'IBM Plex Mono', monospace; font-size: 10.5px; fill: #e5ede9; }
+      .mono-mint { font-family: 'IBM Plex Mono', monospace; font-size: 10px; fill: #13442a; font-weight: 500; }
+      .mono-amber { font-family: 'IBM Plex Mono', monospace; font-size: 10px; fill: #5c430b; font-weight: 500; }
+    </style>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 2 L 8 5 L 1 8" fill="none" stroke="#354740" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="ah-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 2 L 8 5 L 1 8" fill="none" stroke="#1e5242" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="ah-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 2 L 8 5 L 1 8" fill="none" stroke="#5c430b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="680" rx="16" class="bg"/>
+  <text x="52" y="54" class="eyebrow">GOOGLE CLOUD AI PROTECTION</text>
+  <text x="52" y="84" class="title">Defense in depth for AI systems and agents</text>
+  <line x1="52" y1="106" x2="1148" y2="106" class="rule"/>
+
+  <!-- TOP: THREE PILLARS -->
+  <text x="52" y="138" class="eyebrow">0-TO-1 LIFECYCLE ARCHITECTURE · MODELS, DATA, AGENTS &amp; TOOLS</text>
+
+  <rect x="52" y="156" width="336" height="180" rx="14" class="card"/>
+  <text x="74" y="184" class="eyebrow-mint">01 DISCOVER AI ASSETS</text>
+  <text x="74" y="210" class="h3">See what is running</text>
+  <text x="74" y="236" class="body-sm">• Models, endpoints &amp; training datasets</text>
+  <text x="74" y="256" class="body-sm">• Managed &amp; shadow AI agents</text>
+  <text x="74" y="276" class="body-sm">• MCP servers, tools &amp; data connectors</text>
+  <rect x="74" y="296" width="292" height="24" rx="12" class="pill-mint"/>
+  <text x="220" y="312" text-anchor="middle" class="mono-mint">CAN’T GOVERN WHAT YOU CAN’T SEE</text>
+
+  <line x1="392" y1="246" x2="428" y2="246" class="arrow-accent" marker-end="url(#ah-accent)"/>
+
+  <rect x="432" y="156" width="336" height="180" rx="14" class="card-dark"/>
+  <text x="454" y="184" class="eyebrow-light">02 SECURE AI ASSETS</text>
+  <text x="454" y="210" class="h3-light">Layer controls around the model</text>
+  <text x="454" y="236" class="body-light">• Preventive &amp; detective AI posture</text>
+  <text x="454" y="256" class="body-light">• Sensitive data &amp; permission boundaries</text>
+  <text x="454" y="276" class="body-light">• Inline Model Armor runtime guardrails</text>
+  <rect x="454" y="296" width="292" height="24" rx="12" class="pill-dark"/>
+  <text x="600" y="312" text-anchor="middle" class="mono-light">DEFENSE IN DEPTH · BLAST-RADIUS LIMITS</text>
+
+  <line x1="772" y1="246" x2="808" y2="246" class="arrow-accent" marker-end="url(#ah-accent)"/>
+
+  <rect x="812" y="156" width="336" height="180" rx="14" class="card"/>
+  <text x="834" y="184" class="eyebrow">03 MANAGE AI THREATS</text>
+  <text x="834" y="210" class="h3">Detect &amp; respond at runtime</text>
+  <text x="834" y="236" class="body-sm">• Prompt injection &amp; tool-misuse alerts</text>
+  <text x="834" y="256" class="body-sm">• Toxic combinations &amp; overprivileged agents</text>
+  <text x="834" y="276" class="body-sm">• Investigation &amp; remediation workflows</text>
+  <rect x="834" y="296" width="292" height="24" rx="12" class="pill-muted"/>
+  <text x="980" y="312" text-anchor="middle" class="mono-sm">CONTINUOUS OVERSIGHT</text>
+
+  <line x1="52" y1="368" x2="1148" y2="368" class="dash"/>
+
+  <!-- BOTTOM: CROSS-ORG SERVICE BLUEPRINT -->
+  <text x="52" y="400" class="eyebrow">CROSS-ORG SERVICE BLUEPRINT · CLOSING THE SEAMS BETWEEN ROLES</text>
+
+  <rect x="52" y="420" width="340" height="114" rx="14" class="card"/>
+  <text x="74" y="446" class="eyebrow">ROLE 01</text>
+  <text x="74" y="470" class="h3">AI Developer</text>
+  <text x="74" y="494" class="body-sm">Builds &amp; deploys agents, connects MCP tools,</text>
+  <text x="74" y="512" class="body-sm">enables guardrails in context without switching</text>
+
+  <line x1="396" y1="477" x2="426" y2="477" class="arrow" marker-end="url(#ah)"/>
+
+  <rect x="430" y="420" width="340" height="114" rx="14" class="card"/>
+  <text x="452" y="446" class="eyebrow">ROLE 02</text>
+  <text x="452" y="470" class="h3">Platform Admin</text>
+  <text x="452" y="494" class="body-sm">Reviews registered agents, governs catalog</text>
+  <text x="452" y="512" class="body-sm">access, and gates high-risk deployments</text>
+
+  <line x1="774" y1="477" x2="804" y2="477" class="arrow" marker-end="url(#ah)"/>
+
+  <rect x="808" y="420" width="340" height="114" rx="14" class="card"/>
+  <text x="830" y="446" class="eyebrow">ROLE 03</text>
+  <text x="830" y="470" class="h3">Security Engineer</text>
+  <text x="830" y="494" class="body-sm">Sees full agent inventory &amp; blast radius,</text>
+  <text x="830" y="512" class="body-sm">enforces controls across Cloud &amp; SecOps</text>
+
+  <!-- FOUNDATION BAR -->
+  <rect x="52" y="564" width="1096" height="68" rx="14" class="card-mint"/>
+  <text x="78" y="591" class="eyebrow-mint">WHERE THIS FOUNDATION LANDED</text>
+  <text x="78" y="616" class="h4-mint">Part of the core foundation of Security Command Center and Cloud’s agent platform</text>
+</svg>
